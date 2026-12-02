@@ -12552,5 +12552,285 @@
       }
     ],
     "addedDate": "2026-11-28"
+  },
+  {
+    "paperId": "ddfdc53c3c9bb06850054983349aa2418e5237af",
+    "arxivId": "",
+    "title": "Heart Diseases Prediction using Deep Learning Neural Network Model",
+    "year": 2020,
+    "published": "2020-01-10",
+    "categories": [],
+    "citationCount": 145,
+    "influentialCitationCount": 11,
+    "url": "https://www.semanticscholar.org/paper/ddfdc53c3c9bb06850054983349aa2418e5237af",
+    "summary": "心疾患は世界中で多くの命を奪う重大な健康問題であり、早期発見が極めて重要です。この研究では、患者の臨床データから心臓病の有無を高精度に予測するディープラーニング（深層学習）モデルを提案しています。公開されているUCI心臓病データセットを使用し、従来の機械学習手法と比較しながら予測性能を検証しました。深層ニューラルネットワークを用いることで、複数の検査値から複雑なパターンを捉え、診断の精度向上を目指しています。",
+    "terms": {
+      "深層ニューラルネットワーク (DNN)": "人間の脳の神経回路を模した仕組みを何層も重ねて、複雑なデータの関連性を学習するAI技術です。",
+      "分類 (Classification)": "集めたデータをあらかじめ決められたグループ（例えば「病気あり」か「病気なし」）に振り分ける作業です。",
+      "UCI心臓病データセット": "心臓病予測の研究で広く使われている、患者の年齢や血圧、コレステロール値などが記録された公開データです。"
+    },
+    "formulas": [
+      {
+        "expression": "\\hat{y} = \\sigma(W x + b)",
+        "meaning": "入力データ $x$ に重み $W$ とバイアス $b$ を掛け合わせ、シグモイド関数 $\\sigma$ で0から1の範囲の病気確率として予測値を算出する式です。"
+      },
+      {
+        "expression": "L = - \\frac{1}{N} \\sum_{i=1}^N \\left( y_i \\log(\\hat{y}_i) + (1 - y_i) \\log(1 - \\hat{y}_i) \\right)",
+        "meaning": "予測した確率と実際の病気の有無との間のズレを測定し、モデルの学習時に最小化すべき誤差を計算するクロスエントロピー損失関数です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "de9a58f230750cfef201f9fd75c032c380d062cb",
+    "arxivId": "1902.04704",
+    "title": "Neural network models and deep learning - a primer for biologists",
+    "year": 2019,
+    "published": "2019-02-13",
+    "categories": [],
+    "citationCount": 479,
+    "influentialCitationCount": 10,
+    "url": "https://arxiv.org/abs/1902.04704",
+    "summary": "生物学の分野でも大量のデータが生成されるようになり、データ解析におけるAI技術の重要性が急速に高まっています。この論文は、生物学者向けにニューラルネットワークやディープラーニングの基礎概念を平易に解説した入門書です。情報が一方向に流れる順伝播型ネットワークや、時系列データを扱う再帰型ネットワーク（RNN）の仕組みを取り上げています。さらに、AIがデータから学習するためのアルゴリズムである誤差逆伝播法の原理についても分かりやすく説明しています。",
+    "terms": {
+      "順伝播型ネットワーク (Feedforward Network)": "入力から出力に向かって情報が一方向にのみ流れる、最も基本的なニューラルネットワーク構造です。",
+      "再帰型ニューラルネットワーク (RNN)": "過去の情報を記憶しながら時系列データを処理できる、時間的なつながりを考慮したネットワークです。",
+      "誤差逆伝播法 (Backpropagation)": "AIの予測結果と正解とのズレを出力側から入力側へと逆向きに伝え、パラメータを正しく調整する学習方法です。"
+    },
+    "formulas": [
+      {
+        "expression": "a = f\\left(\\sum_{j} w_j x_j + b\\right)",
+        "meaning": "複数の入力値 $x_j$ とそれぞれの重み $w_j$ を掛け合わせた総和にバイアス $b$ を加え、活性化関数 $f$ を通してニューロンの出力 $a$ を得る基本式です。"
+      },
+      {
+        "expression": "w \\leftarrow w - \\eta \\frac{\\partial L}{\\partial w}",
+        "meaning": "計算された誤差 $L$ を減らす方向へ、学習率 $\\eta$ を使ってモデルの重み $w$ を少しずつ更新する勾配降下法の式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "586adcb189d98c52cda7fd63669a2a08256b3f6a",
+    "arxivId": "",
+    "title": "Wind speed forecasting method based on deep learning strategy using empirical wavelet transform, long short term memory neural network and Elman neural network",
+    "year": 2018,
+    "published": "2018-01-15",
+    "categories": [],
+    "citationCount": 434,
+    "influentialCitationCount": 10,
+    "url": "https://www.semanticscholar.org/paper/586adcb189d98c52cda7fd63669a2a08256b3f6a",
+    "summary": "風力発電は天候によって発電量が激しく変動するため、効率的な電力供給には風速の正確な予測が欠かせません。この研究では、経験的ウェーブレット変換（EWT）、LSTM、そしてエルマンニューラルネットワークを組み合わせた新しい深層学習手法を提案しています。まず複雑な風速データをウェーブレット変換で扱いやすい複数の周波数成分に分解します。その後、長期的な変化に強いLSTMと短期的な変化を捉えるエルマンネットワークを併用することで、風速の予測精度を大きく向上させています。",
+    "terms": {
+      "経験的ウェーブレット変換 (EWT)": "複雑で変動が激しい波形データを、異なる周波数ごとの扱いやすい複数の波に分解する数学的手法です。",
+      "長短期記憶 (LSTM)": "過去の重要な情報を長期間記憶したり不要な情報を忘れたりする仕組みを持つ、時系列データ向けのAIモデルです。",
+      "エルマンニューラルネットワーク": "直前の内部状態を次の計算に反映させることで、短期的な文脈の推移を捉えることができる再帰型ネットワークです。"
+    },
+    "formulas": [
+      {
+        "expression": "f_t = \\sigma(W_f \\cdot [h_{t-1}, x_t] + b_f)",
+        "meaning": "LSTMにおいて、過去の情報をどの程度捨て去るかを現在の入力 $x_t$ と1つ前の状態 $h_{t-1}$ から決定する「忘却ゲート」の式です。"
+      },
+      {
+        "expression": "h_t = f(W_h x_t + U_h h_{t-1} + b_h)",
+        "meaning": "エルマンネットワークにおいて、現在の入力 $x_t$ と直前の隠れ状態 $h_{t-1}$ を組み合わせて現在の状態 $h_t$ を更新する計算式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "88acb197734199350847212c2266b323c81b1356",
+    "arxivId": "",
+    "title": "A spatially explicit deep learning neural network model for the prediction of landslide susceptibility",
+    "year": 2020,
+    "published": "2020-05-01",
+    "categories": [],
+    "citationCount": 310,
+    "influentialCitationCount": 10,
+    "url": "https://www.semanticscholar.org/paper/88acb197734199350847212c2266b323c81b1356",
+    "summary": "気候変動に伴い土砂崩れの危険性が増大しており、どこで土砂崩れが起きやすいかを地図上で事前に把握することが防災上重要です。この研究では、土砂崩れの発生しやすさを空間的に予測するための深層学習モデルを開発・検証しています。ベトナムのムオンライ地区で記録された217件の土砂崩れ実績と、斜面の傾斜や地質などの9つの環境要因をデータベース化しました。このモデルにより、高精度なハザードマップを作成し、効果的な防災計画に役立てることが可能になります。",
+    "terms": {
+      "土砂崩れ感受性 (Landslide Susceptibility)": "地形や地質、気象条件などに基づいて、特定の場所で土砂崩れがどれくらい発生しやすいかを示す度合いです。",
+      "地理空間データベース": "地形、標高、地質、降水量などの位置情報を伴う様々なデータを整理して格納したデータ集です。",
+      "空間予測モデル": "単に発生するかどうかだけでなく、「どの場所で」発生するかという地理的位置情報を直接考慮して予測を行うモデルです。"
+    },
+    "formulas": [
+      {
+        "expression": "P(Y=1|X) = \\frac{1}{1 + e^{-z}}",
+        "meaning": "傾斜や地質などの環境要因から得られた数値 $z$ を0から1の範囲に変換し、特定の場所で土砂崩れが発生する確率を算出する式です。"
+      },
+      {
+        "expression": "\\text{AUC} = \\int_{0}^{1} \\text{TPR}(\\text{FPR}) \\, d(\\text{FPR})",
+        "meaning": "予測モデルが土砂崩れの危険エリアをどれほど正しく見分けられているかを表す、評価指標（ROC曲線下面積）の式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "b8a2fb97fb72725210ffd8af52446a88c88f072d",
+    "arxivId": "",
+    "title": "Deep Cybersecurity: A Comprehensive Overview from Neural Network and Deep Learning Perspective",
+    "year": 2021,
+    "published": "2021-02-16",
+    "categories": [],
+    "citationCount": 280,
+    "influentialCitationCount": 10,
+    "url": "https://www.semanticscholar.org/paper/b8a2fb97fb72725210ffd8af52446a88c88f072d",
+    "summary": "サイバー攻撃の手法が日々巧妙化する中、従来の固定的なルールによるセキュリティ対策では未知の脅威を防ぐことが難しくなっています。この論文は、様々な深層学習技術をサイバーセキュリティ対策に応用するための包括的な概要をまとめたレビューです。画像や時系列などを得意とする多様なAIモデルが、不正侵入の検知やウイルスの解析にどう使われているかを整理しています。また、深層学習モデル自体の弱点や、セキュリティ分野特有の実用上の課題についても多角的に議論しています。",
+    "terms": {
+      "不正侵入検知システム (IDS)": "ネットワークやコンピュータ内の通信を常時監視し、不審なアクセスや攻撃を自動で見つけて警告するシステムです。",
+      "自己符号化器 (Autoencoder)": "データを一度圧縮してから元に戻す過程を学習し、正常とは異なる異常な通信をあぶり出すAIモデルです。",
+      "敵対的生成ネットワーク (GAN)": "偽データを作る側と見破る側の2つのAIを競わせることで、高度な攻撃シミュレーションや防御策を生成する技術です。"
+    },
+    "formulas": [
+      {
+        "expression": "L_{\\text{recon}} = \\|x - \\hat{x}\\|^2",
+        "meaning": "元の通信データ $x$ と自己符号化器で復元したデータ $\\hat{x}$ の差を測り、このズレが大きい場合に異常な通信とみなす再構成誤差の式です。"
+      },
+      {
+        "expression": "\\min_G \\max_D V(D, G)",
+        "meaning": "偽物を作る生成器 $G$ とそれを見破る識別器 $D$ がお互いに競い合って精度を高める、GANの学習目的を表す式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "d4a5c2ab2b459426869e1a3ab1550897b005303e",
+    "arxivId": "2407.13193",
+    "title": "Retrieval-augmented generation for natural language processing: a survey",
+    "year": 2024,
+    "published": "2024-07-18",
+    "categories": [],
+    "citationCount": 205,
+    "influentialCitationCount": 10,
+    "url": "https://arxiv.org/abs/2407.13193",
+    "summary": "大規模言語モデル（LLM）は高い文章作成能力を持つ一方で、もっともらしい嘘をつく「ハルシネーション」や最新知識の不足が課題となっています。そこで、外部のデータベースから信頼できる情報を検索し、それを踏まえて回答を作成させる「検索拡張生成（RAG）」という技術が注目されています。この論文は、自然言語処理におけるRAGの仕組み、構成要素、および最新の研究動向を網羅したサーベイです。RAGを導入することで、モデルを作り直すことなく最新情報や専門知識を正確に反映させることが可能になります。",
+    "terms": {
+      "検索拡張生成 (RAG)": "AIが回答を作成する前に外部の文書集から関連情報を検索し、その事実を根拠にして文章を生成する手法です。",
+      "ハルシネーション (Hallucination)": "AIが事実とは異なる誤った情報を、まるで本当であるかのように堂々と出力してしまう現象です。",
+      "大規模言語モデル (LLM)": "膨大なテキストデータを学習し、人間のように自然な対話や文章作成ができる高度なAIです。"
+    },
+    "formulas": [
+      {
+        "expression": "P(y|x) = \\sum_{d \\in D} P(y|x, d) P(d|x)",
+        "meaning": "質問 $x$ に対して適切な文書 $d$ を見つけ出す確率 $P(d|x)$ と、その文書を使って正しい回答 $y$ を生成する確率を統合して最終回答を求める式です。"
+      },
+      {
+        "expression": "\\text{sim}(q, d) = \\frac{q \\cdot d}{\\|q\\| \\|d\\|}",
+        "meaning": "質問文のベクトル $q$ と保存されている文書ベクトル $d$ の向きの近さ（コサイン類似度）を計算し、関連する文書を探し出す式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "106176d796eda5efcd8a4d84ce98267350d679b9",
+    "arxivId": "",
+    "title": "An introduction to Deep Learning in Natural Language Processing: Models, techniques, and tools",
+    "year": 2021,
+    "published": "2021-07-01",
+    "categories": [],
+    "citationCount": 620,
+    "influentialCitationCount": 9,
+    "url": "https://www.semanticscholar.org/paper/106176d796eda5efcd8a4d84ce98267350d679b9",
+    "summary": "自然言語処理（NLP）は、コンピュータが人間の使う日常的な言葉を理解し、対話や翻訳を行うための技術分野です。この論文は、近年の深層学習の発展によって性能が向上したNLP分野の主要なモデルや手法、ツールについて平易に解説した入門書です。文章のポジティブ・ネガティブを判定する感情分析や機械翻訳などのタスクにおいて、深層学習がどう使われているかを整理しています。また、実際の研究開発で役立つプログラミングツールやフレームワークについても紹介しています。",
+    "terms": {
+      "自然言語処理 (NLP)": "人間が話したり書いたりする日常の言葉をコンピュータに分析・理解させる技術です。",
+      "感情分析 (Sentiment Analysis)": "レビュー文やSNSの投稿から、書き手の気持ちが肯定的か否定的かをAIが自動判別する技術です。",
+      "単語埋め込み (Word Embedding)": "単語の意味をコンピュータが扱えるように、意味の近さを距離として表した数列（ベクトル）に変換する技術です。"
+    },
+    "formulas": [
+      {
+        "expression": "\\text{Softmax}(z_i) = \\frac{e^{z_i}}{\\sum_{j} e^{z_j}}",
+        "meaning": "モデルが出力した数値スコア $z$ を、合計が1（100%）になる確率に変換して、次に続く単語や分類カテゴリを判定する式です。"
+      },
+      {
+        "expression": "\\text{Attention}(Q, K, V) = \\text{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V",
+        "meaning": "文章の中で「どの単語に強く注目すべきか」を計算し、文脈に応じた重要な情報を取り出すアテンション機構の式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "0f266a49416705a0c680b82baafeceae282117a2",
+    "arxivId": "",
+    "title": "Machine Learning and Natural Language Processing in Mental Health: Systematic Review",
+    "year": 2021,
+    "published": "2021-05-01",
+    "categories": [],
+    "citationCount": 559,
+    "influentialCitationCount": 9,
+    "url": "https://www.semanticscholar.org/paper/0f266a49416705a0c680b82baafeceae282117a2",
+    "summary": "心の不調を早期に発見して適切なケアを提供することは、現代社会における極めて重要な医療課題です。この論文は、機械学習や自然言語処理の技術をメンタルヘルス研究に応用した既存の研究を網羅的に調査した系統的レビューです。SNSの投稿文や電子カルテなどのテキストデータから、うつ病や自殺リスク、不安症の兆候を検知する技術的手法をまとめています。様々な研究の成果と課題を整理することで、客観的かつ早期の精神健康支援にAIを役立てる道筋を示しています。",
+    "terms": {
+      "系統的レビュー (Systematic Review)": "特定のテーマに関する既存の学術論文を公平なルールに基づいて網羅的に集め、客観的に分析・要約する調査方法です。",
+      "テキストマイニング (Text Mining)": "大量の文章データの中から、意味のあるパターンや傾向を統計やAIを使って見つけ出す技術です。",
+      "臨床記録 (Clinical Records)": "医師やカウンセラーが患者との対話や診断結果を書き残した、カルテなどの医療テキストデータです。"
+    },
+    "formulas": [
+      {
+        "expression": "F_1 = 2 \\cdot \\frac{\\text{Precision} \\cdot \\text{Recall}}{\\text{Precision} + \\text{Recall}}",
+        "meaning": "病気の兆候を見逃さない割合（再現率）と、誤判定を避ける割合（適合率）のバランスを総合的に評価する指標の計算式です。"
+      },
+      {
+        "expression": "\\text{TF-IDF}(t, d, D) = \\text{TF}(t, d) \\times \\log\\left(\\frac{|D|}{|\\{d \\in D : t \\in d\\}|}\\right)",
+        "meaning": "患者の文章の中で、特定の単語 $t$ がその文章を特徴づける重要キーワードである度合いを計算する式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "be6db6fab0943fd776a33e840310e60f6ebc5355",
+    "arxivId": "2205.08501",
+    "title": "Experimentally realized in situ backpropagation for deep learning in photonic neural networks",
+    "year": 2022,
+    "published": "2022-05-17",
+    "categories": [],
+    "citationCount": 394,
+    "influentialCitationCount": 9,
+    "url": "https://arxiv.org/abs/2205.08501",
+    "summary": "現在のAI計算では電子回路が使われていますが、消費電力の増大や処理速度の限界が課題となっています。この研究では、光（レーザー光など）を使って超高速かつ省エネルギーでAI計算を行う「光ニューラルネットワーク」を開発し、実験に成功しました。光干渉計を並べたシリコンチップの上で、光の信号を直接用いてパラメータの調整（誤差逆伝播）を行っています。コンピュータの電子回路と光チップの間でデータを何度も変換することなく、チップ単体でAIの学習を完結させることが可能になります。",
+    "terms": {
+      "光ニューラルネットワーク": "電気信号の代わりに光の波の干渉を利用して、超高速かつ省電力で計算を行う次世代のニューラルネットワークです。",
+      "マッハ・ツェンダー干渉計 (MZI)": "光を2つの経路に分けてから再び重ね合わせることで、光の強さや波のズレを精密に調整する光学機器です。",
+      "インサイチュ学習 (In situ Learning)": "外部のコンピュータに頼るのではなく、光チップそのものの上で直接モデルの学習やパラメータ更新を行う仕組みです。"
+    },
+    "formulas": [
+      {
+        "expression": "I = |E|^2",
+        "meaning": "検出器で観測される光の強さ $I$ は、到達した光の波の振幅 $E$ の大きさの2乗に比例することを示す式です。"
+      },
+      {
+        "expression": "E_{\\text{out}} = U E_{\\text{in}}",
+        "meaning": "入力された光の波 $E_{\\text{in}}$ が光回路の変換行列 $U$ を通ることで、計算結果としての出力光 $E_{\\text{out}}$ に変化することを表す式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
+  },
+  {
+    "paperId": "09faa2e5a16141b1282b7eaac55d53e548cab6ef",
+    "arxivId": "1907.00350",
+    "title": "Random Vector Functional Link Neural Network based Ensemble Deep Learning",
+    "year": 2019,
+    "published": "2019-06-30",
+    "categories": [],
+    "citationCount": 237,
+    "influentialCitationCount": 9,
+    "url": "https://arxiv.org/abs/1907.00350",
+    "summary": "通常の深層学習モデルは高い性能を持つ一方で、パラメータの計算に膨大な時間と電力を消費します。この論文では、学習を大幅に高速化できるランダムベクトル関数リンク（RVFL）という仕組みを多層化し、さらに合体させた新しい深層学習手法を提案しています。中間層の重みをあえてランダムに固定し、出力部分の重みだけを数学的な方程式で一気に解くことで、長時間の学習を不要にしました。さらに複数のモデルを組み合わせることで、高速性を保ちながら高い予測精度を達成しています。",
+    "terms": {
+      "ランダムベクトル関数リンク (RVFL)": "途中の計算パラメータをランダムに固定し、最後の出力パラメータだけを一発の計算で解くことで超高速に学習できるネットワークです。",
+      "アンサンブル学習 (Ensemble Learning)": "1つのモデルだけでなく複数のモデルを組み合わせ、それぞれの予測結果を統合して全体の精度と安定性を高める手法です。",
+      "閉形式の解 (Closed-form Solution)": "試行錯誤を繰り返すことなく、数式によって一回の計算で直接求められる数学的な答えのことです。"
+    },
+    "formulas": [
+      {
+        "expression": "W = (H^T H + \\lambda I)^{-1} H^T Y",
+        "meaning": "反復計算を行わず、行列計算によって一発で最適な出力の重み $W$ を直接求める閉形式の解の式です。"
+      },
+      {
+        "expression": "H = [g(X W_h + B) \\quad X]",
+        "meaning": "変換後の中間層のデータ $g(X W_h + B)$ に、元の入力データ $X$ そのものを直接付け足して特徴を強化した行列 $H$ を作る式です。"
+      }
+    ],
+    "addedDate": "2026-12-02"
   }
 ]
