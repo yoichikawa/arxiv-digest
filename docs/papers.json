@@ -22333,5 +22333,261 @@
       }
     ],
     "addedDate": "2026-12-30"
+  },
+  {
+    "paperId": "809050d37558415379ada42b34ca8d999ae7fb16",
+    "arxivId": "",
+    "title": "Image recognition method based on deep learning",
+    "year": 2017,
+    "published": "2017-05-28",
+    "categories": [],
+    "citationCount": 49,
+    "influentialCitationCount": 2,
+    "url": "https://www.semanticscholar.org/paper/809050d37558415379ada42b34ca8d999ae7fb16",
+    "summary": "コンピュータに画像の内容を理解させる画像認識の分野では、従来は人間が手作業で画像の特徴を定義して判別を行っていました。この論文では、人間の脳の仕組みを模したディープラーニング（深層学習）を用いて、コンピュータ自身に画像の特徴を学習させる手法を解説しています。特に画像の空間的な配置を捉えるのが得意な畳み込みニューラルネットワーク（CNN）を中心とした仕組みが整理されています。これにより、物体の種類分けや特定を従来よりも高い精度で行う枠組みが示されています。",
+    "terms": {
+      "ディープラーニング": "人間の神経回路を模した多層のネットワークを使い、大量のデータから自動で特徴を学習する技術です。",
+      "画像認識": "コンピュータが画像データを解析し、そこに何が写っているかを判断する技術です。",
+      "畳み込みニューラルネットワーク (CNN)": "画像の形や模様のパターンを効率よく検出するために作られた、画像認識に強いAIの仕組みです。",
+      "特徴抽出": "画像の中から輪郭や色、模様など、対象を見分けるために重要な目印を取り出す処理のことです。"
+    },
+    "formulas": [
+      {
+        "expression": "y = f(\\sum_{i} w_i x_i + b)",
+        "meaning": "人工ニューロンが複数の入力信号に重みを掛け算して足し合わせ、バイアスを加えて次の層へ信号を送る基本的な計算式です。"
+      },
+      {
+        "expression": "(I * K)(x, y) = \\sum_{m} \\sum_{n} I(x-m, y-n) K(m, n)",
+        "meaning": "入力画像に小さなフィルター（重み）を重ねてスライドさせ、特定の特徴を抽出する畳み込み演算の式です。"
+      }
+    ],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "a101e2ba42a11f2f931364772ae65b118735b4c4",
+    "arxivId": "",
+    "title": "RETRACTED ARTICLE: Recognition of plant leaf diseases based on computer vision",
+    "year": 2020,
+    "published": "2020-09-04",
+    "categories": [],
+    "citationCount": 101,
+    "influentialCitationCount": 0,
+    "url": "https://www.semanticscholar.org/paper/a101e2ba42a11f2f931364772ae65b118735b4c4",
+    "summary": "農業分野では、作物の葉に現れる病気の見落としや診断ミスが収穫量の減少につながる問題があります。この論文では、コンピュータビジョン技術を活用して植物の葉の画像を自動解析し、病気の種類を識別する手法を提案しています。葉の写真から色の変化や斑点などの病変部位を特定し、機械学習モデルによって健康な葉と病気の葉を自動で分類します。専門家が目視で行っていた診断作業を、画像判定により自動化・効率化できる可能性を示しています。",
+    "terms": {
+      "コンピュータビジョン": "カメラや画像データから人間と同じように周囲の状況や物体を認識・理解する技術です。",
+      "病変検出": "植物の葉などに現れた変色や斑点など、病気特有の異常な部分を見つけ出す処理のことです。",
+      "画像セグメンテーション": "画像全体から関心のある対象（ここでは葉や病気の部分）の境界をピクセル単位で切り分ける手法です。"
+    },
+    "formulas": [
+      {
+        "expression": "\\text{Accuracy} = \\frac{TP + TN}{TP + TN + FP + FN}",
+        "meaning": "正しく病気と診断できた数と正しく健康と診断できた数を、全体の検査数で割った正解率を表す計算式です。"
+      }
+    ],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "cb472fbaad1b02a03b6593db25eb665b6b3f67ca",
+    "arxivId": "2009.03224",
+    "title": "A Review on Near-Duplicate Detection of Images using Computer Vision Techniques",
+    "year": 2020,
+    "published": "2020-01-06",
+    "categories": [],
+    "citationCount": 73,
+    "influentialCitationCount": 0,
+    "url": "https://arxiv.org/abs/2009.03224",
+    "summary": "インターネット上では、元の画像に文字を追加したり色味を変えたりした「ほぼ同じ画像（ニアデュープリケート画像）」が大量に拡散されています。こうした画像の氾濫は検索エンジンの効率を落とし、著作権侵害の温床にもなっています。本論文では、画像の解像度変更やトリミング、色調補正などの加工が施されていても元の画像を同一と判定するコンピュータビジョン技術を包括的に調査しています。画像の重要な部分を数値化して比較する様々なアルゴリズムの性能や課題を整理しています。",
+    "terms": {
+      "ニアデュープリケート画像": "元の画像に対してトリミングや色調変更、文字の追加などの微細な加工が加えられた、ほぼ同一の画像のことです。",
+      "検索エンジン": "大量の画像やウェブ情報の中から、ユーザーが探しているものを見つけ出すシステムのことです。",
+      "特徴記述子": "画像の特徴（角や輪郭など）を他の画像と比較しやすいように数値の列として表現したものです。"
+    },
+    "formulas": [
+      {
+        "expression": "\\text{Sim}(A, B) = \\frac{A \\cdot B}{\\|A\\| \\|B\\|}",
+        "meaning": "2枚の画像から得られた特徴ベクトル同士の角度を計算し、どれくらい似ているかをマイナス1からプラス1の間で表すコサイン類似度の式です。"
+      },
+      {
+        "expression": "d(x, y) = \\sqrt{\\sum_{i=1}^n (x_i - y_i)^2}",
+        "meaning": "2つの画像特徴データの距離を測るユークリッド距離の式で、値が小さいほど画像が互いに似ていることを示します。"
+      }
+    ],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "5ecc9d2073755a1364433d83df2a4007e42b16e1",
+    "arxivId": "",
+    "title": "Sign Language Recognition System using Convolutional Neural Network and Computer Vision",
+    "year": 2020,
+    "published": "2020-12-11",
+    "categories": [],
+    "citationCount": 64,
+    "influentialCitationCount": 0,
+    "url": "https://www.semanticscholar.org/paper/5ecc9d2073755a1364433d83df2a4007e42b16e1",
+    "summary": "聴覚や言語に障害を持つ人とそうでない人との円滑なコミュニケーションを助けるため、手話を自動で翻訳する技術が求められています。この論文では、カメラで撮影した手話のジェスチャーを畳み込みニューラルネットワーク（CNN）で解析し、リアルタイムで認識するシステムを開発しています。画像から手の位置や指の形を正確に検出し、あらかじめ学習させた手話パターンのどれに該当するかを特定します。手話の動作を即座にテキストなどに変換することで、日常会話の補助ツールとして活用できる成果を示しています。",
+    "terms": {
+      "ジェスチャー認識": "カメラで捉えた手や体の動きを解析し、その動作が何を意味しているかをコンピュータが判別する技術です。",
+      "リアルタイム処理": "映像が撮影された瞬間に遅延なく即座に解析と結果の出力を行う仕組みのことです。",
+      "分類器": "入力されたデータ（手の形など）があらかじめ決められたどのグループ（文字や単語）に属するかを判定するアルゴリズムです。"
+    },
+    "formulas": [
+      {
+        "expression": "P(y = c \\mid x) = \\frac{e^{z_c}}{\\sum_{j} e^{z_j}}",
+        "meaning": "入力された手話の画像が各文字や単語の候補である確率を計算し、最も確率の高い手話を選択するためのソフトマックス関数です。"
+      },
+      {
+        "expression": "L = -\\sum_{c} y_c \\log(\\hat{y}_c)",
+        "meaning": "AIが予測した手話の分類結果と正解との間のズレの大きさを計算し、学習の修正に用いるクロスエントロピー損失の式です。"
+      }
+    ],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "bbad1ff5078e9c80f6c73e292f094df872b0c7bf",
+    "arxivId": "",
+    "title": "Feature extraction for image recognition and computer vision",
+    "year": 2009,
+    "published": "2009-09-11",
+    "categories": [],
+    "citationCount": 54,
+    "influentialCitationCount": 0,
+    "url": "https://www.semanticscholar.org/paper/bbad1ff5078e9c80f6c73e292f094df872b0c7bf",
+    "summary": "コンピュータに画像の内容を理解させる際、生のピクセルデータをそのまま扱うと情報量が多すぎて効率的な処理ができません。この論文では、画像認識に必要な重要情報だけを抜き出す「特徴抽出」の技術について詳しくまとめています。物体の輪郭、角（コーナー）、模様の向きなどを数値化することで、物体の向きや大きさが変わっても安定して検出できるように工夫されています。機械学習モデルに入力するための前処理として、適切な特徴抽出がいかに認識精度を左右するかを論じています。",
+    "terms": {
+      "エッジ検出": "画像の中で明るさが急激に変化する境界線（輪郭）を見つけ出す画像処理の手法です。",
+      "不変特徴量": "画像の明るさが変わったり、回転や拡大縮小が行われたりしても値が変化しにくい安定した目印のことです。",
+      "前処理": "AIが分析しやすいように、元の画像データのノイズを取り除いたり形式を整えたりする準備作業のことです。"
+    },
+    "formulas": [
+      {
+        "expression": "\\nabla I = \\left( \\frac{\\partial I}{\\partial x}, \\frac{\\partial I}{\\partial y} \\right)",
+        "meaning": "画像の明るさが縦方向と横方向でどれくらい急激に変化しているかを表す勾配ベクトルの式です。"
+      },
+      {
+        "expression": "|\\nabla I| = \\sqrt{\\left(\\frac{\\partial I}{\\partial x}\\right)^2 + \\left(\\frac{\\partial I}{\\partial y}\\right)^2}",
+        "meaning": "画像の輪郭部分の強さを計算するための勾配の大きさを表す式です。"
+      }
+    ],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "7c165f29c0c0cc644e6ed7d752a3910d5c63de47",
+    "arxivId": "",
+    "title": "Progress in Pattern Recognition, Image Analysis, Computer Vision, and Applications",
+    "year": 2013,
+    "published": "2013",
+    "categories": [],
+    "citationCount": 43,
+    "influentialCitationCount": 0,
+    "url": "https://www.semanticscholar.org/paper/7c165f29c0c0cc644e6ed7d752a3910d5c63de47",
+    "summary": "パターン認識やコンピュータビジョンは、画像から意味のある情報を取り出して産業や社会に応用するための重要領域です。この書籍・論文集では、文字認識、生体認証、医療画像解析など、多岐にわたる画像応用技術の進展がまとめられています。画像に含まれるノイズの除去から、物体の検出、そして高精度な分類に至るまでの一連のアルゴリズムが体系的に解説されています。研究者や技術者が実世界の様々な課題に画像解析を適用するための知見が整理されています。",
+    "terms": {
+      "パターン認識": "画像や音声などの複雑なデータの中から、規則性や特定の形状を見つけ出して種類を識別する技術です。",
+      "生体認証": "指紋や顔、虹彩など、個人の身体的な特徴の画像を解析して本人確認を行うシステムです。",
+      "画像解析": "画像データを数学的な処理や統計手法を用いて分析し、有用な数値や情報を導き出す作業のことです。"
+    },
+    "formulas": [
+      {
+        "expression": "J(w) = \\frac{w^T S_B w}{w^T S_W w}",
+        "meaning": "グループごとの違いを最大にしつつグループ内のばらつきを最小にする、判別分析でよく使われるフィッシャーの評価指標です。"
+      }
+    ],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "bb02acd856fb75002362c890664b71bcc3567ab3",
+    "arxivId": "",
+    "title": "Computer Vision and Deep Learning Transforming Image Recognition and Beyond",
+    "year": 2024,
+    "published": "2024-03-06",
+    "categories": [],
+    "citationCount": 24,
+    "influentialCitationCount": 0,
+    "url": "https://www.semanticscholar.org/paper/bb02acd856fb75002362c890664b71bcc3567ab3",
+    "summary": "コンピュータビジョンは、人間の視覚システムや脳の認識メカニズムをコンピュータ上で再現することを目指す技術です。本論文では、ディープラーニングの導入によって画像認識技術がどのように進化し、他分野へ波及しているかを解説しています。膨大な画像データから高精度に人や物を認識できるようになったことで、自動運転、医療診断、科学研究など幅広い領域へ活用が広がっています。画像を見るだけでなく、状況を深く理解して次の行動を支援する技術への転換について述べています。",
+    "terms": {
+      "物体検出": "画像の中に何が写っているかだけでなく、それが画像のどこにあるのか位置まで四角い枠で特定する技術です。",
+      "自動運転": "カメラやセンサーで周囲の道路状況や障害物をAIが認識し、人間の代わりに車を走行させる技術です。",
+      "医療診断支援": "レントゲンやCTスキャンなどの医療画像から病気の兆候をAIが検出し、医師の診断を助けるシステムです。"
+    },
+    "formulas": [
+      {
+        "expression": "w \\leftarrow w - \\eta \\frac{\\partial L}{\\partial w}",
+        "meaning": "AIが予測の誤りを減らすために、学習率と呼ばれる歩幅を使ってモデルの重みパラメータを更新する勾配降下法の式です。"
+      }
+    ],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "4244ce569c43e5d5f51415e72ea612abb984d9b2",
+    "arxivId": "",
+    "title": "Computer vision and image recognition in archaeology",
+    "year": 2019,
+    "published": "2019-05-13",
+    "categories": [],
+    "citationCount": 15,
+    "influentialCitationCount": 0,
+    "url": "https://www.semanticscholar.org/paper/4244ce569c43e5d5f51415e72ea612abb984d9b2",
+    "summary": "遺跡の発掘現場では膨大な量の写真が撮影されますが、それらを手作業で整理して目録を作成するには多大な労力がかかります。本研究では、トルコのチャタル・ヒュユク遺跡で撮影された約15万枚の写真に対し、既存の画像認識APIと機械学習ツール（Google AutoML）を適用しました。道具や人骨、土器などの画像から、写っている遺物の種類を自動で判別してタグ付け（メタデータの付与）を行う試みです。AIを活用することで、考古学的な発見や資料検索の効率を大幅に向上させられることを実証しています。",
+    "terms": {
+      "メタデータ": "画像データそのものに付随する「何が写っているか」「撮影場所」などの説明情報のことです。",
+      "API": "外部の開発者が作成した便利なプログラムやAI機能を、自分のシステムから呼び出して利用するための接続口です。",
+      "AutoML": "専門的なプログラミングを行わなくても、データをアップロードするだけで自動的に最適な機械学習モデルを作成してくれる仕組みです。"
+    },
+    "formulas": [],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "f1803cad140f57963b42dce889f79089c415a822",
+    "arxivId": "",
+    "title": "Algorithm Based on the Mixing Ratio of Road Asphalt Materials: from the Auxiliary Perspective of Computer Vision Image Recognition",
+    "year": 2023,
+    "published": "2023-08-09",
+    "categories": [],
+    "citationCount": 0,
+    "influentialCitationCount": 0,
+    "url": "https://www.semanticscholar.org/paper/f1803cad140f57963b42dce889f79089c415a822",
+    "summary": "道路舗装に使われるアスファルトは、骨材やアスファルト樹脂などの材料の混合比率によって道路の耐久性が大きく左右されます。従来は抜き取り検査や手作業の計測に頼っていましたが、本論文では画像認識を活用して混合比を補助的に判定するアルゴリズムを提案しています。舗装材料の表面画像をカメラで撮影し、コンピュータビジョン技術を用いて材料の粒の大きさや分散状態を解析します。材料が均一に混ざり合っているかを画像から迅速に判定することで、道路工事の品質管理を効率化しています。",
+    "terms": {
+      "骨材": "アスファルトやコンクリートを作る際に混ぜ合わされる、砂利や砂などの岩石素材のことです。",
+      "混合比": "強度や耐久性を適切に保つために、複数の原材料をどのくらいの割合で混ぜるかを表した数値です。",
+      "品質管理": "作られた製品や施工された道路が決められた基準を満たしているかを検査・保証する一連の活動です。"
+    },
+    "formulas": [
+      {
+        "expression": "R_i = \\frac{A_i}{A_{\\text{total}}}",
+        "meaning": "画像全体の面積の中で特定の材料の粒子が占める面積の割合を計算し、材料の混ざり具合を評価する式です。"
+      }
+    ],
+    "addedDate": "2026-12-31"
+  },
+  {
+    "paperId": "c4f89c3ea318357ba4bc293faa642b210313791d",
+    "arxivId": "",
+    "title": "MLP-WOA Neural Network-Based Automated Grading of Fruits and Vegetable Quality Detection for Food Industry Using Artificial Intelligence Techniques (Computer Vision—Image Recognition)",
+    "year": 2021,
+    "published": "2021-05-11",
+    "categories": [],
+    "citationCount": 0,
+    "influentialCitationCount": 0,
+    "url": "https://www.semanticscholar.org/paper/c4f89c3ea318357ba4bc293faa642b210313791d",
+    "summary": "食品業界では、出荷される野菜や果物の傷の有無や熟成度を目視で選別する作業に多くの人手とコストがかかっています。この論文では、人工知能とコンピュータビジョンを組み合わせ、野菜や果物の品質を自動で等級分けするシステムを提案しています。カメラ画像から色や形状、表面の傷などの特徴を抽出し、多層パーセプトロン（MLP）というニューラルネットワークで判定します。さらにクジラの捕食行動をヒントにした最適化アルゴリズム（WOA）を組み合わせてAIの調整を自動化し、高い精度で選別できることを示しています。",
+    "terms": {
+      "多層パーセプトロン (MLP)": "入力を受け取って複雑な判断を行う複数の計算層を重ねた、基本的なニューラルネットワーク構造です。",
+      "クジラ最適化アルゴリズム (WOA)": "クジラが獲物を取り囲んで追い詰める狩りの行動を真似て、AIの最適な計算設定を効率よく見つける手法です。",
+      "グレーディング": "農産物などの農産物を、傷の有無や大きさ、色味などに基づいて等級（ランク）に分ける作業のことです。"
+    },
+    "formulas": [
+      {
+        "expression": "\\vec{D} = |\\vec{C} \\cdot \\vec{X}^*(t) - \\vec{X}(t)|",
+        "meaning": "WOAにおいて、現在の探索場所と最良の目標地点との間の距離を計算する式です。"
+      },
+      {
+        "expression": "\\vec{X}(t+1) = \\vec{X}^*(t) - \\vec{A} \\cdot \\vec{D}",
+        "meaning": "獲物（最良の解）に向かってクジラが位置を移動するように、AIのパラメータの値を更新する計算式です。"
+      }
+    ],
+    "addedDate": "2026-12-31"
   }
 ]
